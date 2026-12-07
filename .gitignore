@@ -1,4 +1,4 @@
-*.tmp
-*.bak
-*.swp
-.DS_Store
+*.tar.gz
+backup.log
+ci.log
+ci_workspace/
